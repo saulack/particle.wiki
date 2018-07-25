@@ -1,2 +1,2 @@
 Welcome to the particle wiki!
-![wireframe](<blockquote class="imgur-embed-pub" lang="en" data-id="1dYsrjF"><a href="//imgur.com/1dYsrjF">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![]([img]https://i.imgur.com/1dYsrjF.jpg[/img])
