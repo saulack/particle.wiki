@@ -9,7 +9,7 @@ After the big bang one single particle of antimatter attempts to return to the c
 ### MVP List
 * Canvas Element
 * Canvas styling
-* Canvas behavior
+* Game behavior
 * game instructions (on opening screen)
 
 ### Important additions
