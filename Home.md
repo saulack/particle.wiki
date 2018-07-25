@@ -15,3 +15,6 @@ After the big bang one single particle of antimatter attempts to return to the c
 ### Important additions
 * Links to portfolio and other relevant links
 * Surroundings styling
+
+### Wireframe
+![](https://i.imgur.com/1dYsrjF.jpg[/img])
